@@ -1,0 +1,11 @@
+# robots.txt para FUROR Agencia de Viajes
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://furor.com.ar/sitemap.xml
+
+# Velocidad de rastreo
+Crawl-delay: 1
+

@@ -1,0 +1,25 @@
+{
+  "name": "FUROR - Agencia de Viajes",
+  "short_name": "FUROR Viajes",
+  "description": "Agencia de viajes especializada en turismo nacional e internacional. Descubrí los mejores destinos de Argentina y Latinoamérica",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#FF6B35",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/plane-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["travel", "lifestyle"],
+  "lang": "es-AR",
+  "dir": "ltr",
+  "scope": "/",
+  "related_applications": [],
+  "prefer_related_applications": false
+}
+

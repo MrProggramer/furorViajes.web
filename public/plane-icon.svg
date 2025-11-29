@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="planeGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF6B35;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FF8C42;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Plane body -->
+  <path d="M 85 45 L 60 40 L 35 20 L 30 20 L 40 40 L 25 38 L 18 30 L 15 30 L 17 40 L 15 50 L 18 50 L 25 42 L 40 40 L 30 60 L 35 60 L 60 40 L 85 35 C 90 35 93 37 93 40 C 93 43 90 45 85 45 Z" 
+        fill="url(#planeGradient)" 
+        stroke="#FF5722" 
+        stroke-width="1"/>
+  
+  <!-- Plane details -->
+  <circle cx="75" cy="40" r="2" fill="#FFFFFF" opacity="0.8"/>
+</svg>
+

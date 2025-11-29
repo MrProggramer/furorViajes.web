@@ -1,0 +1,105 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: auto;
+    scroll-padding-top: 2rem;
+    overflow-x: hidden;
+  }
+  
+  /* Desactivar animaciones para usuarios que prefieren movimiento reducido */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+  
+  body {
+    @apply antialiased font-sans;
+    overflow-x: hidden;
+  }
+  
+  /* Títulos principales con Righteous */
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display;
+    letter-spacing: 0.02em;
+  }
+  
+  /* Optimización GPU: Forzar aceleración por hardware */
+  * {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+@layer utilities {
+  /* Optimización: will-change para elementos animados */
+  .will-animate {
+    will-change: transform, opacity;
+  }
+  
+  .will-animate-scale {
+    will-change: transform;
+  }
+  
+  /* Limpiar will-change después de la animación */
+  .animate-done {
+    will-change: auto;
+  }
+
+  .animate-fade-in {
+    animation: fadeIn 1s ease-in;
+    /* GPU acceleration */
+    transform: translateZ(0);
+    backface-visibility: hidden;
+    perspective: 1000px;
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(20px) translateZ(0);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0) translateZ(0);
+    }
+  }
+
+  .animate-float {
+    animation: float 3s ease-in-out infinite;
+    /* GPU acceleration */
+    transform: translateZ(0);
+    will-change: transform;
+  }
+
+  @keyframes float {
+    0%, 100% {
+      transform: translateY(0px) translateZ(0);
+    }
+    50% {
+      transform: translateY(-10px) translateZ(0);
+    }
+  }
+  
+  /* Optimización: Usar transform en lugar de top/left/bottom/right */
+  .gpu-accelerated {
+    transform: translateZ(0);
+    backface-visibility: hidden;
+    perspective: 1000px;
+  }
+  
+  /* Optimización de imágenes */
+  img {
+    content-visibility: auto;
+    contain: layout style paint;
+  }
+}
+
